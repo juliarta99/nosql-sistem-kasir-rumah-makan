@@ -4,7 +4,8 @@
 
 | Peran (petunjuk teknis) | Nama / NIM | Luaran utama |
 |---|---|---|
-| Ketua & koordinator | `<nama> / <NIM>` | README.md, laporan gabungan, klaster Atlas, undangan tim |
-| Perancang data | `<nama> / <NIM>` | BAB II, 01_schema.js, PERUBAHAN_DAN_ALASAN.md §1–5 |
-| Pengembang data & query | `<nama> / <NIM>` | 02_seed.js, 03_crud.js, 04_aggregation.js |
-| Penguji & evaluator | `<nama> / <NIM>` | 05_indeks_explain.js, 06_pengujian.js, BAB IV, dump/ |
+| Ketua & koordinator | `Si Ngurah Putu Juliarta / 2408561004` | 01_schema.js, README.md, laporan gabungan, klaster Atlas, undangan tim |
+| Perancang data | `<nama> / <NIM>` | Pertanyaan analitik, model dokumen, BAB II, 02_seed.js |
+| Pengembang data | `<nama> / <NIM>` | 03_crud.js, BAB III (CRUD) |
+| Pengembang query | `<nama> / <NIM>` | 04_aggregation.js, BAB III (aggregation) |
+| Penguji dan evaluator | `<nama> / <NIM>` | 05_indeks_explain.js, 06_pengujian.js, BAB IV, dump/ |
