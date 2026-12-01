@@ -8,4 +8,4 @@
 | Perancang data | `<nama> / <NIM>` | Pertanyaan analitik, model dokumen, BAB II, 02_seed.js |
 | Pengembang data | `<nama> / <NIM>` | 03_crud.js, BAB III (CRUD) |
 | Pengembang query | `<nama> / <NIM>` | 04_aggregation.js, BAB III (aggregation) |
-| Penguji dan evaluator | `<nama> / <NIM>` | 05_indeks_explain.js, 06_pengujian.js, BAB IV, dump/ |
+| Penguji dan evaluator | `I Wayan Yudhiastara Sudarmawan / 2408561025` | 05_indeks_explain.js, 06_pengujian.js, BAB IV, dump/ |
